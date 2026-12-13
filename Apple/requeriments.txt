@@ -1,0 +1,4 @@
+torch==2.3.0 
+numpy==2.5.4
+coremltools==8.0b2 
+torchvision==0.18.0
